@@ -1,0 +1,463 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-11-24 09:39+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: app.py:117
+msgid "AlgoMed Healthcare Chat Assistant"
+msgstr ""
+
+#: app.py:155
+msgid "Overview"
+msgstr ""
+
+#: app.py:155
+msgid "Demo"
+msgstr ""
+
+#: app.py:155
+msgid "Contact us"
+msgstr ""
+
+#: app.py:310
+msgid "LLM Dashboard"
+msgstr ""
+
+#: dashboard.py:34 dashboard.py:62
+msgid "Question"
+msgstr ""
+
+#: dashboard.py:35 dashboard.py:104
+msgid "What are the symptoms of Yellow Fever?"
+msgstr ""
+
+#: dashboard.py:36 dashboard.py:104
+msgid "What causes Katayama Fever?"
+msgstr ""
+
+#: dashboard.py:37 dashboard.py:104
+msgid "What is the most common feature of the Doege–Potter syndrome?"
+msgstr ""
+
+#: dashboard.py:38 dashboard.py:105
+msgid "Dinutuximab is used for treatment of which disease?"
+msgstr ""
+
+#: dashboard.py:39 dashboard.py:105
+msgid "Is lenvatinib effective for thyroid cancer?"
+msgstr ""
+
+#: dashboard.py:40 dashboard.py:105
+msgid "Is amoxicillin used for treatment of malnutrition in children?"
+msgstr ""
+
+#: dashboard.py:41 dashboard.py:106
+msgid "What part of what body organ controls the circadian clock?"
+msgstr ""
+
+#: dashboard.py:42 dashboard.py:106
+msgid ""
+"Is the consumption of chocolate associated with an increase in "
+"cardiovascular disease?"
+msgstr ""
+
+#: dashboard.py:43 dashboard.py:106
+msgid "What is the relation between stroke risk and coffee consumption?"
+msgstr ""
+
+#: dashboard.py:45 dashboard.py:62
+msgid "Response"
+msgstr ""
+
+#: dashboard.py:46
+msgid ""
+"- Yellow Fever typically causes fever, muscle pain with prominent backache, "
+"headache, shivers, loss of appetite, and nausea or vomiting.\n"
+"- Most patients improve and their symptoms disappear after 3 to 4 days.\n"
+"- Half of the patients who enter the toxic phase may die within 10-14 days, "
+"while the rest recover without significant organ damage.\n"
+"- It is important to note that vaccination is the most important measure for "
+"preventing Yellow Fever."
+msgstr ""
+
+#: dashboard.py:47
+msgid ""
+"- Katayama fever is caused by an acute infection with Schistosoma spp., "
+"which are parasitic worms.\n"
+"- It is predominantly reported in travelers from non-endemic regions, "
+"meaning areas where the infection is not common.\n"
+"- The exact cause of the fever is not fully understood, but it is believed "
+"to be related to the immune response and inflammation caused by the "
+"infection.\n"
+"- The body's immune system reacts to the presence of the parasites, leading "
+"to symptoms such as high fever, dry cough, and general malaise.\n"
+"- Inflammatory markers in the blood, such as blood sedimentation rate, C-"
+"reactive protein, and serum amyloid A, may be elevated but not "
+"significantly.\n"
+"- Eosinophilia, which is an increase in a specific type of white blood cells "
+"called eosinophils, is often observed and can persist despite treatment.\n"
+"- Blood coagulation markers, such as D-dimer values and thrombin activity, "
+"may be increased, indicating a higher tendency for blood clotting.\n"
+"- Radiographic findings, such as multiple pulmonary and hepatic (liver) "
+"opacities seen in CT scans, can also be observed in some cases.\n"
+"- Recurrence of fever is not uncommon even with anti-helminthic treatment, "
+"and the best strategy to prevent recurrence is still unknown."
+msgstr ""
+
+#: dashboard.py:48
+msgid ""
+"The most common feature of the Doege-Potter syndrome is hypoglycemia, which "
+"is low blood sugar levels."
+msgstr ""
+
+#: dashboard.py:49
+msgid "Dinutuximab is used for the treatment of high-risk neuroblastoma."
+msgstr ""
+
+#: dashboard.py:50
+msgid ""
+"Yes, lenvatinib is effective for thyroid cancer.\n"
+"\n"
+"- Lenvatinib is a targeted therapy for patients with advanced, "
+"differentiated thyroid cancer.\n"
+"- It is a small-molecule multikinase inhibitor that works by blocking "
+"specific proteins involved in tumor growth and angiogenesis (formation of "
+"new blood vessels).\n"
+"- In a phase 2 trial, lenvatinib showed promising results in patients with "
+"advanced, radioiodine-refractory, differentiated thyroid cancer.\n"
+"- The objective response rate (percentage of patients with tumor shrinkage) "
+"was 50%, with partial responses reported.\n"
+"- The median time to response was 3.6 months and the median response "
+"duration was 12.7 months.\n"
+"- The median progression-free survival (time without disease progression) "
+"was 12.6 months.\n"
+"- Lenvatinib also showed a positive response in patients who had received "
+"previous targeted therapy.\n"
+"- However, it is important to note that lenvatinib has some limitations and "
+"can cause side effects such as weight loss, hypertension, proteinuria, and "
+"diarrhea.\n"
+"- Further research is needed to fully understand the effectiveness and "
+"safety of lenvatinib for thyroid cancer."
+msgstr ""
+
+#: dashboard.py:51
+msgid ""
+"Yes, amoxicillin is used for the treatment of malnutrition in children.\n"
+"\n"
+"- A study compared two groups of children with severe acute malnutrition, "
+"one group received a 7-day course of amoxicillin and the other group did not "
+"receive antibiotics.\n"
+"- The group of children treated with amoxicillin had a worse recovery rate "
+"at 4 weeks compared to the group without antibiotics, but the recovery rates "
+"were similar after up to 12 weeks of therapy.\n"
+"- The difference in recovery rate at 4 weeks was most strongly associated "
+"with the receipt of amoxicillin.\n"
+"- Another study found that adding routine antibiotic agents, including "
+"amoxicillin, to nutritional therapy increased recovery rates and decreased "
+"mortality among children with severe acute malnutrition.\n"
+"- The study concluded that the addition of antibiotics to therapeutic "
+"regimens for uncomplicated severe acute malnutrition was associated with a "
+"significant improvement in recovery and mortality rates."
+msgstr ""
+
+#: dashboard.py:52
+msgid ""
+"The circadian clock is controlled by a network of oscillatory structures in "
+"the body, with a master clock located in the suprachiasmatic nuclei (SCN) of "
+"the hypothalamus. This master clock adjusts the timing of other self-"
+"sustained oscillators in the brain and peripheral organs.\n"
+"\n"
+"In mammals, the central clock for the circadian rhythm is located in the "
+"hypothalamus, specifically in the SCN. This clock regulates the timing of "
+"behaviors and physiological processes that occur throughout the day.\n"
+"\n"
+"However, clock genes that control the circadian rhythm have also been found "
+"in other areas of the brain and peripheral tissues. The specific roles of "
+"these extra-SCN circadian clocks in the brain are still not fully "
+"understood.\n"
+"\n"
+"In the study mentioned, researchers genetically deleted a clock component "
+"called Bmal1 in the ventral forebrain of mice. This deletion affected the "
+"temporal patterns of locomotor activity, sleep-wakefulness, and feeding "
+"behaviors, suggesting that the ventral forebrain clocks play a critical role "
+"in generating precise circadian behaviors.\n"
+"\n"
+"To summarize, the circadian clock is controlled by a network of oscillatory "
+"structures in the body, with a master clock located in the SCN of the "
+"hypothalamus. Clock genes that control the circadian rhythm are also found "
+"in other areas of the brain and peripheral tissues. The specific roles of "
+"these extra-SCN circadian clocks are still being studied."
+msgstr ""
+
+#: dashboard.py:53
+msgid ""
+"No, the consumption of chocolate is actually associated with a lower risk of "
+"cardiovascular disease.\n"
+"\n"
+"The study found that chocolate consumption was inversely associated with the "
+"risk of myocardial infarction (heart attack).\n"
+"\n"
+"Compared to non-consumers, those who consumed 3-4 servings of chocolate per "
+"week had a lower risk of heart attack.\n"
+"\n"
+"A meta-analysis of multiple studies also found that chocolate consumption "
+"was associated with a lower risk of ischemic heart disease.\n"
+"\n"
+"Traditional chocolate, derived from cocoa beans, contains flavanols, which "
+"are natural antioxidants that can have health benefits.\n"
+"\n"
+"While acute consumption of cocoa can temporarily increase blood pressure, "
+"the long-term effects of chocolate consumption are beneficial for "
+"cardiovascular health.\n"
+"\n"
+"Overall, the evidence suggests that moderate consumption of chocolate can "
+"lower the risk of cardiovascular disease.\n"
+"\n"
+"However, it's important to note that this information is based on the "
+"studies mentioned and may not apply to all types of chocolate or individuals."
+msgstr ""
+
+#: dashboard.py:54
+msgid ""
+"- Heavier coffee consumption (more than 3 cups per day) is associated with a "
+"decreased risk of stroke.\n"
+"- This association is independent of other vascular risk factors.\n"
+"- There is no clear biological mechanism yet to explain how coffee provides "
+"cardiovascular health benefits.\n"
+"- Further research is needed to fully understand the effects of coffee on "
+"stroke risk."
+msgstr ""
+
+#: dashboard.py:66
+msgid "Please login for access to this chatbot!"
+msgstr ""
+
+#: dashboard.py:74 dashboard.py:76
+msgid "Login"
+msgstr ""
+
+#: dashboard.py:79
+msgid "Logout"
+msgstr ""
+
+#: dashboard.py:83
+msgid "Username/password is incorrect"
+msgstr ""
+
+#: dashboard.py:85
+msgid "Please login for chat functionality"
+msgstr ""
+
+#: dashboard.py:97
+msgid "Sample questions"
+msgstr ""
+
+#: dashboard.py:104 dashboard.py:132
+msgid "Diagnostic"
+msgstr ""
+
+#: dashboard.py:105 dashboard.py:121 dashboard.py:124
+msgid "Medicinal"
+msgstr ""
+
+#: dashboard.py:106 dashboard.py:112 dashboard.py:116
+msgid "Informative"
+msgstr ""
+
+#: dashboard.py:116
+msgid "Use Informative Question as Input?"
+msgstr ""
+
+#: dashboard.py:117 dashboard.py:125 dashboard.py:133
+msgid "Use question"
+msgstr ""
+
+#: dashboard.py:124
+msgid "Use Medicinal Question as Input?"
+msgstr ""
+
+#: dashboard.py:129
+msgid "Diagnostics"
+msgstr ""
+
+#: dashboard.py:132
+msgid "Use Diagnostic Question as Input?"
+msgstr ""
+
+#: dashboard.py:166
+msgid "Welcome to our Healthcare Agent! "
+msgstr ""
+
+#: dashboard.py:169
+msgid "Help Instructions"
+msgstr ""
+
+#: dashboard.py:172
+msgid ""
+"<h11>Here are some instructions on how to use the app!</h11>\n"
+"                                <ol>\n"
+"                                    <li>Please select a sample question by "
+"clicking on the \"Use question\" from the options displayed in the sampe "
+"questions section!</li>\n"
+"                                    <li>After selecting the sample question "
+"the chat input will get populated! </li>\n"
+"                                    <li>Click on \"Get Answer\" to generate "
+"answers using LLMs!</li>\n"
+"                                    <li><b>This is a Demo verison of the app "
+"with pre-computed responses. For the chatbot functionality please get in "
+"touch with us at <a href=\"mailto:info@algoanalytics.com\" style=\"color: "
+"#789be6;\">info@algoanalytics.com</a></b> </li>\n"
+"                                </ol>\n"
+"                            "
+msgstr ""
+
+#: dashboard.py:200
+msgid "Chat with our LLM-Powered Healthcare Agent"
+msgstr ""
+
+#: dashboard.py:200
+msgid "Please use only sample questions!"
+msgstr ""
+
+#: dashboard.py:203
+msgid "Get Answer"
+msgstr ""
+
+#: dashboard.py:203
+msgid "Click only if sample question is selected!"
+msgstr ""
+
+#: dashboard.py:218 dashboard.py:261
+msgid "Generating your answer ✨"
+msgstr ""
+
+#: dashboard.py:226 dashboard.py:271
+msgid "Not able to find anything. Please ask another question."
+msgstr ""
+
+#: homepage_content.py:18
+msgid "AlgoMed"
+msgstr ""
+
+#: homepage_content.py:19 homepage_content.py:105
+msgid "A Healthcare Chat Assistant for all your medical questions!"
+msgstr ""
+
+#: homepage_content.py:20 homepage_content.py:106
+msgid "Powered by Large Language Models (LLM)"
+msgstr ""
+
+#: homepage_content.py:56
+msgid "Medical Document Understanding"
+msgstr ""
+
+#: homepage_content.py:57
+msgid ""
+"Our advanced healthcare chatbot can effortlessly analyze various medical "
+"documents, including research papers and clinical notes. Simplify your "
+"medical data interpretation as our chatbot handles complexity, allowing you "
+"to focus on delivering quality healthcare."
+msgstr ""
+
+#: homepage_content.py:62 homepage_content.py:111
+msgid "Precise and Summarized Responses"
+msgstr ""
+
+#: homepage_content.py:63
+msgid ""
+"Say goodbye to lengthy medical jargon. Our chatbot provides precise and "
+"concise answers, summarizing complex medical information into easy-to-"
+"understand responses. Enhance patient communication and trust in your "
+"healthcare services."
+msgstr ""
+
+#: homepage_content.py:68 homepage_content.py:115
+msgid "Contextually Aware"
+msgstr ""
+
+#: homepage_content.py:69
+msgid ""
+"Our chatbot understands the context of medical queries and adapts its "
+"responses accordingly. It engages in interactive conversations, guiding "
+"users to provide relevant medical details for accurate responses. Every "
+"interaction is designed to be productive and meaningful."
+msgstr ""
+
+#: homepage_content.py:80
+msgid "For more information please contact us at"
+msgstr ""
+
+#: homepage_content.py:104
+msgid "AlgoAnalytics brings you AlgoMed!"
+msgstr ""
+
+#: homepage_content.py:108
+msgid "Clinical Data Analysis"
+msgstr ""
+
+#: homepage_content.py:109
+msgid ""
+"Our advanced healthcare chatbot can effortlessly analyze various clinical "
+"data, including research papers and clinical notes. Simplify your data "
+"interpretation as our chatbot handles complexity, allowing you to focus on "
+"delivering quality healthcare."
+msgstr ""
+
+#: homepage_content.py:112
+msgid ""
+"Say goodbye to lengthy medical jargon. Our chatbot provides precise and "
+"concise answers, summarizing complex medical information into easy-to-"
+"understand responses."
+msgstr ""
+
+#: homepage_content.py:116
+msgid ""
+"Our chatbot understands the context of medical queries and adapts its "
+"responses accordingly. It engages in interactive conversations, guiding "
+"users to provide relevant medical details for accurate responses."
+msgstr ""
+
+#: homepage_content.py:519
+msgid "Try Demo"
+msgstr ""
+
+#: homepage_content.py:529
+msgid "Address"
+msgstr ""
+
+#: homepage_content.py:530
+msgid ""
+"Alacrity India Innovation Centre, Ideas to Impacts Building.\n"
+"                \n"
+"Pallod Farm Lane 3, \n"
+"\n"
+" Near Vijay Sales, \n"
+"\n"
+" Baner Road, Pune - 411045"
+msgstr ""
+
+#: homepage_content.py:536
+msgid "Email"
+msgstr ""
+
+#: homepage_content.py:537
+msgid "info@algoanalytics.com"
+msgstr ""
+
+#: homepage_content.py:563
+msgid "Social Presence"
+msgstr ""

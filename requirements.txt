@@ -1,0 +1,14 @@
+streamlit==1.25.0
+python-dotenv
+tiktoken==0.6.0  
+toml
+numpy
+streamlit_lottie
+streamlit_option_menu==0.3.6
+utils
+numpy
+tiktoken
+# translation 
+
+polib==1.1.0
+python-gettext

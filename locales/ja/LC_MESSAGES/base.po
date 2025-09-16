@@ -1,0 +1,460 @@
+#
+msgid ""
+msgstr ""
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#: app.py:117
+msgid "AlgoMed Healthcare Chat Assistant"
+msgstr "アルゴムヘルスケアチャットアシスタント"
+
+#: app.py:155
+msgid "Overview"
+msgstr "概要"
+
+#: app.py:155
+msgid "Demo"
+msgstr "デモ"
+
+#: app.py:155
+msgid "Contact us"
+msgstr "お問い合わせ"
+
+#: app.py:310
+msgid "LLM Dashboard"
+msgstr "LLMダッシュボード"
+
+#: dashboard.py:34 dashboard.py:62
+msgid "Question"
+msgstr "質問"
+
+#: dashboard.py:35 dashboard.py:104
+msgid "What are the symptoms of Yellow Fever?"
+msgstr "黄熱病の症状は何ですか？"
+
+#: dashboard.py:36 dashboard.py:104
+msgid "What causes Katayama Fever?"
+msgstr "カタヤマ熱の原因は何ですか？"
+
+#: dashboard.py:37 dashboard.py:104
+msgid "What is the most common feature of the Doege–Potter syndrome?"
+msgstr "Doege -Potter症候群の最も一般的な特徴は何ですか？"
+
+#: dashboard.py:38 dashboard.py:105
+msgid "Dinutuximab is used for treatment of which disease?"
+msgstr "ジヌツキシマブは、どの病気の治療に使用されますか？"
+
+#: dashboard.py:39 dashboard.py:105
+msgid "Is lenvatinib effective for thyroid cancer?"
+msgstr "レンバチニブは甲状腺がんに効果的ですか？"
+
+#: dashboard.py:40 dashboard.py:105
+msgid "Is amoxicillin used for treatment of malnutrition in children?"
+msgstr "アモキシシリンは子供の栄養失調の治療に使用されていますか？"
+
+#: dashboard.py:41 dashboard.py:106
+msgid "What part of what body organ controls the circadian clock?"
+msgstr "どのボディオルガンが概日時計を制御するのか？"
+
+#: dashboard.py:42 dashboard.py:106
+msgid ""
+"Is the consumption of chocolate associated with an increase in "
+"cardiovascular disease?"
+msgstr "チョコレートの消費は心血管疾患の増加に関連していますか？"
+
+#: dashboard.py:43 dashboard.py:106
+msgid "What is the relation between stroke risk and coffee consumption?"
+msgstr "脳卒中のリスクとコーヒー消費の関係は何ですか？"
+
+#: dashboard.py:45 dashboard.py:62
+msgid "Response"
+msgstr "応答"
+
+#: dashboard.py:46
+msgid ""
+"- Yellow Fever typically causes fever, muscle pain with prominent backache, headache, shivers, loss of appetite, and nausea or vomiting.\n"
+"- Most patients improve and their symptoms disappear after 3 to 4 days.\n"
+"- Half of the patients who enter the toxic phase may die within 10-14 days, while the rest recover without significant organ damage.\n"
+"- It is important to note that vaccination is the most important measure for preventing Yellow Fever."
+msgstr ""
+" - 黄熱病は通常、顕著な腰痛、頭痛、震え、食欲不振、吐き気や嘔吐を伴う発熱、筋肉の痛みを引き起こします。\n"
+" - ほとんどの患者は改善し、症状は3〜4日後に消えます。\n"
+" - 毒性相に入る患者の半分は10〜14日以内に死亡する可能性がありますが、残りは重大な臓器損傷なしに回復します。\n"
+" - ワクチン接種は黄熱病を防ぐための最も重要な尺度であることに注意することが重要です。"
+
+#: dashboard.py:47
+msgid ""
+"- Katayama fever is caused by an acute infection with Schistosoma spp., which are parasitic worms.\n"
+"- It is predominantly reported in travelers from non-endemic regions, meaning areas where the infection is not common.\n"
+"- The exact cause of the fever is not fully understood, but it is believed to be related to the immune response and inflammation caused by the infection.\n"
+"- The body's immune system reacts to the presence of the parasites, leading to symptoms such as high fever, dry cough, and general malaise.\n"
+"- Inflammatory markers in the blood, such as blood sedimentation rate, C-reactive protein, and serum amyloid A, may be elevated but not significantly.\n"
+"- Eosinophilia, which is an increase in a specific type of white blood cells called eosinophils, is often observed and can persist despite treatment.\n"
+"- Blood coagulation markers, such as D-dimer values and thrombin activity, may be increased, indicating a higher tendency for blood clotting.\n"
+"- Radiographic findings, such as multiple pulmonary and hepatic (liver) opacities seen in CT scans, can also be observed in some cases.\n"
+"- Recurrence of fever is not uncommon even with anti-helminthic treatment, and the best strategy to prevent recurrence is still unknown."
+msgstr ""
+" - カタヤマ熱は、寄生虫虫である住血吸虫属の急性感染症によって引き起こされます。\n"
+" - それは主に非流行地域の旅行者で報告されています。つまり、感染が一般的ではない領域を意味します。\n"
+" - 発熱の正確な原因は完全には理解されていませんが、感染によって引き起こされる免疫反応と炎症に関連していると考えられています。\n"
+" - 体の免疫系は寄生虫の存在に反応し、高熱、乾燥咳、一般的なmal怠感などの症状につながります。\n"
+" - 血液沈降速度、C反応性タンパク質、血清アミロイドAなど、血液中の炎症マーカーは上昇する可能性がありますが、有意ではありません。\n"
+" - 好酸球増加症は、好酸球と呼ばれる特定の種類の白血球の増加であり、しばしば観察され、治療にもかかわらず持続する可能性があります。\n"
+" -  D-ダイマー値やトロンビン活性などの血液凝固マーカーが増加する可能性があり、血液凝固の傾向が高いことを示しています。\n"
+" -  CTスキャンで見られる多発性肺および肝臓（肝臓）の不透明度などのX線撮影所見も、場合によっては観察できます。\n"
+" - 発熱の再発は、抗ヘルティック治療でさえ珍しくなく、再発を防ぐための最良の戦略は依然として不明です。"
+
+#: dashboard.py:48
+msgid ""
+"The most common feature of the Doege-Potter syndrome is hypoglycemia, which "
+"is low blood sugar levels."
+msgstr "Doege-Potter症候群の最も一般的な特徴は、低血糖症であり、これは低血糖レベルです。"
+
+#: dashboard.py:49
+msgid "Dinutuximab is used for the treatment of high-risk neuroblastoma."
+msgstr "ジヌツキシマブは、高リスクの神経芽細胞腫の治療に使用されます。"
+
+#: dashboard.py:50
+msgid ""
+"Yes, lenvatinib is effective for thyroid cancer.\n"
+"\n"
+"- Lenvatinib is a targeted therapy for patients with advanced, differentiated thyroid cancer.\n"
+"- It is a small-molecule multikinase inhibitor that works by blocking specific proteins involved in tumor growth and angiogenesis (formation of new blood vessels).\n"
+"- In a phase 2 trial, lenvatinib showed promising results in patients with advanced, radioiodine-refractory, differentiated thyroid cancer.\n"
+"- The objective response rate (percentage of patients with tumor shrinkage) was 50%, with partial responses reported.\n"
+"- The median time to response was 3.6 months and the median response duration was 12.7 months.\n"
+"- The median progression-free survival (time without disease progression) was 12.6 months.\n"
+"- Lenvatinib also showed a positive response in patients who had received previous targeted therapy.\n"
+"- However, it is important to note that lenvatinib has some limitations and can cause side effects such as weight loss, hypertension, proteinuria, and diarrhea.\n"
+"- Further research is needed to fully understand the effectiveness and safety of lenvatinib for thyroid cancer."
+msgstr ""
+"はい、レンバチニブは甲状腺がんに効果的です。\n"
+"\n"
+"-Lenvatinibは、進行した分化甲状腺癌の患者に対する標的療法です。\n"
+" - それは、腫瘍の成長と血管新生（新しい血管の形成）に関与する特定のタンパク質をブロックすることにより機能する小分子マルチキナーゼ阻害剤です。\n"
+" - 第2相試験で、レンバチニブは、進行した放射性ヨウ素refractory甲状腺癌の患者で有望な結果を示しました。\n"
+" - 客観的な反応率（腫瘍収縮患者の割合）は50％で、部分的な反応が報告されています。\n"
+" - 応答までの時間の中央値は3.6か月で、応答期間の中央値は12.7か月でした。\n"
+" - 無増悪生存期間の中央値（病気の進行のない時間）は12.6ヶ月でした。\n"
+"-Lenvatinibは、以前の標的療法を受けた患者でも肯定的な反応を示しました。\n"
+" - ただし、レンバチニブにはいくつかの制限があり、減量、高血圧、タンパク尿、下痢などの副作用を引き起こす可能性があることに注意することが重要です。\n"
+" - 甲状腺癌に対するレンバチニブの有効性と安全性を完全に理解するには、さらなる研究が必要です。"
+
+#: dashboard.py:51
+msgid ""
+"Yes, amoxicillin is used for the treatment of malnutrition in children.\n"
+"\n"
+"- A study compared two groups of children with severe acute malnutrition, one group received a 7-day course of amoxicillin and the other group did not receive antibiotics.\n"
+"- The group of children treated with amoxicillin had a worse recovery rate at 4 weeks compared to the group without antibiotics, but the recovery rates were similar after up to 12 weeks of therapy.\n"
+"- The difference in recovery rate at 4 weeks was most strongly associated with the receipt of amoxicillin.\n"
+"- Another study found that adding routine antibiotic agents, including amoxicillin, to nutritional therapy increased recovery rates and decreased mortality among children with severe acute malnutrition.\n"
+"- The study concluded that the addition of antibiotics to therapeutic regimens for uncomplicated severe acute malnutrition was associated with a significant improvement in recovery and mortality rates."
+msgstr ""
+"はい、アモキシシリンは子供の栄養失調の治療に使用されます。\n"
+"\n"
+" - 研究では、重度の急性栄養失調の子供の2つのグループを比較し、1つのグループが7日間のアモキシシリンを受け、もう1つのグループは抗生物質を受けませんでした。\n"
+" - アモキシシリンで治療された子供のグループは、抗生物質のないグループと比較して4週間で回復率が悪かったが、回収率は最大12週間の治療後に類似していた。\n"
+" -  4週間での回復率の違いは、アモキシシリンの受領と最も強く関連していました。\n"
+" - 別の研究では、アモキシシリンを含むルーチン抗生物質を栄養療法に添加すると、重度の急性栄養失調の子供の回復率が増加し、死亡率が低下することがわかりました。\n"
+" - この研究は、合併症のない重度の急性栄養失調に対する治療レジメンへの抗生物質の添加は、回復率と死亡率の大幅な改善と関連していると結論付けました。"
+
+#: dashboard.py:52
+msgid ""
+"The circadian clock is controlled by a network of oscillatory structures in the body, with a master clock located in the suprachiasmatic nuclei (SCN) of the hypothalamus. This master clock adjusts the timing of other self-sustained oscillators in the brain and peripheral organs.\n"
+"\n"
+"In mammals, the central clock for the circadian rhythm is located in the hypothalamus, specifically in the SCN. This clock regulates the timing of behaviors and physiological processes that occur throughout the day.\n"
+"\n"
+"However, clock genes that control the circadian rhythm have also been found in other areas of the brain and peripheral tissues. The specific roles of these extra-SCN circadian clocks in the brain are still not fully understood.\n"
+"\n"
+"In the study mentioned, researchers genetically deleted a clock component called Bmal1 in the ventral forebrain of mice. This deletion affected the temporal patterns of locomotor activity, sleep-wakefulness, and feeding behaviors, suggesting that the ventral forebrain clocks play a critical role in generating precise circadian behaviors.\n"
+"\n"
+"To summarize, the circadian clock is controlled by a network of oscillatory structures in the body, with a master clock located in the SCN of the hypothalamus. Clock genes that control the circadian rhythm are also found in other areas of the brain and peripheral tissues. The specific roles of these extra-SCN circadian clocks are still being studied."
+msgstr ""
+"概日時計は、体内の振動構造のネットワークによって制御されており、視床下部の上核（SCN）にマスター時計があります。このマスタークロックは、脳と末梢臓器の他の自立した発振器のタイミングを調整します。\n"
+"\n"
+"哺乳類では、概日リズムの中央時計は視床下部、特にSCNにあります。このクロックは、1日を通して発生する行動と生理学的プロセスのタイミングを調節します。\n"
+"\n"
+"しかし、概日リズムを制御する時計遺伝子は、脳および末梢組織の他の領域でも発見されています。脳内のこれらの超SCN概日時計の特定の役割は、まだ完全には理解されていません。\n"
+"\n"
+"言及された研究では、研究者は、マウスの腹側前脳でBMAL1と呼ばれる時計コンポーネントを遺伝的に削除しました。この削除は、運動活動、睡眠覚醒、および摂食行動の時間的パターンに影響を与え、腹側の前脳の時計が正確な概日行動を生成する上で重要な役割を果たすことを示唆しています。\n"
+"\n"
+"要約すると、概日時計は体内の振動構造のネットワークによって制御され、視床下部のSCNにマスタークロックがあります。概日リズムを制御する時計遺伝子は、脳および末梢組織の他の領域にも見られます。これらの余分なSCN概日時計の特定の役割はまだ研究されています。"
+
+#: dashboard.py:53
+msgid ""
+"No, the consumption of chocolate is actually associated with a lower risk of cardiovascular disease.\n"
+"\n"
+"The study found that chocolate consumption was inversely associated with the risk of myocardial infarction (heart attack).\n"
+"\n"
+"Compared to non-consumers, those who consumed 3-4 servings of chocolate per week had a lower risk of heart attack.\n"
+"\n"
+"A meta-analysis of multiple studies also found that chocolate consumption was associated with a lower risk of ischemic heart disease.\n"
+"\n"
+"Traditional chocolate, derived from cocoa beans, contains flavanols, which are natural antioxidants that can have health benefits.\n"
+"\n"
+"While acute consumption of cocoa can temporarily increase blood pressure, the long-term effects of chocolate consumption are beneficial for cardiovascular health.\n"
+"\n"
+"Overall, the evidence suggests that moderate consumption of chocolate can lower the risk of cardiovascular disease.\n"
+"\n"
+"However, it's important to note that this information is based on the studies mentioned and may not apply to all types of chocolate or individuals."
+msgstr ""
+"いいえ、チョコレートの消費は、実際には心血管疾患のリスクが低いことに関連しています。\n"
+"\n"
+"この研究では、チョコレートの消費は心筋梗塞（心臓発作）のリスクと反比例していることがわかりました。\n"
+"\n"
+"非消費者と比較して、週に3〜4サービングのチョコレートを消費した人は、心臓発作のリスクが低くなりました。\n"
+"\n"
+"複数の研究のメタ分析では、チョコレートの消費が虚血性心疾患のリスクが低いことと関連していることがわかりました。\n"
+"\n"
+"ココア豆に由来する伝統的なチョコレートには、健康上の利点を持つことができる天然の酸化防止剤であるフラバノールが含まれています。\n"
+"\n"
+"ココアの急性消費は一時的に血圧を上げる可能性がありますが、チョコレート消費の長期的な影響は心血管の健康に有益です。\n"
+"\n"
+"全体として、この証拠は、チョコレートの中程度の消費が心血管疾患のリスクを低下させる可能性があることを示唆しています。\n"
+"\n"
+"ただし、この情報は言及された研究に基づいており、あらゆる種類のチョコレートや個人には適用されない可能性があることに注意することが重要です。"
+
+#: dashboard.py:54
+msgid ""
+"- Heavier coffee consumption (more than 3 cups per day) is associated with a decreased risk of stroke.\n"
+"- This association is independent of other vascular risk factors.\n"
+"- There is no clear biological mechanism yet to explain how coffee provides cardiovascular health benefits.\n"
+"- Further research is needed to fully understand the effects of coffee on stroke risk."
+msgstr ""
+" - より重いコーヒー消費（1日あたり3カップ以上）は、脳卒中のリスクの低下に関連しています。\n"
+" - この関連は、他の血管リスク因子とは無関係です。\n"
+" - コーヒーが心血管の健康上の利点をどのように提供するかを説明する明確な生物学的メカニズムはまだありません。\n"
+" - 脳卒中リスクに対するコーヒーの影響を完全に理解するには、さらなる研究が必要です。"
+
+#: dashboard.py:66
+msgid "Please login for access to this chatbot!"
+msgstr "このチャットボットへのアクセスのためにログインしてください！"
+
+#: dashboard.py:74 dashboard.py:76
+msgid "Login"
+msgstr "ログイン"
+
+#: dashboard.py:79
+msgid "Logout"
+msgstr "ログアウト"
+
+#: dashboard.py:83
+msgid "Username/password is incorrect"
+msgstr "ユーザー名/パスワードが正しくありません"
+
+#: dashboard.py:85
+msgid "Please login for chat functionality"
+msgstr "チャット機能についてはログインしてください"
+
+#: dashboard.py:97
+msgid "Sample questions"
+msgstr "サンプルの質問"
+
+#: dashboard.py:104 dashboard.py:132
+msgid "Diagnostic"
+msgstr "診断"
+
+#: dashboard.py:105 dashboard.py:121 dashboard.py:124
+msgid "Medicinal"
+msgstr "薬用"
+
+#: dashboard.py:106 dashboard.py:112 dashboard.py:116
+msgid "Informative"
+msgstr "有益な"
+
+#: dashboard.py:116
+msgid "Use Informative Question as Input?"
+msgstr "有益な質問を入力として使用しますか？"
+
+#: dashboard.py:117 dashboard.py:125 dashboard.py:133
+msgid "Use question"
+msgstr "質問を使用してください"
+
+#: dashboard.py:124
+msgid "Use Medicinal Question as Input?"
+msgstr "薬用の質問を入力として使用しますか？"
+
+#: dashboard.py:129
+msgid "Diagnostics"
+msgstr "診断"
+
+#: dashboard.py:132
+msgid "Use Diagnostic Question as Input?"
+msgstr "診断質問を入力として使用しますか？"
+
+#: dashboard.py:166
+msgid "Welcome to our Healthcare Agent! "
+msgstr "ヘルスケアエージェントへようこそ！"
+
+#: dashboard.py:169
+msgid "Help Instructions"
+msgstr "指示に役立ちます"
+
+#: dashboard.py:172
+msgid ""
+"<h11>Here are some instructions on how to use the app!</h11>\n"
+"                                <ol>\n"
+"                                    <li>Please select a sample question by clicking on the \"Use question\" from the options displayed in the sampe questions section!</li>\n"
+"                                    <li>After selecting the sample question the chat input will get populated! </li>\n"
+"                                    <li>Click on \"Get Answer\" to generate answers using LLMs!</li>\n"
+"                                    <li><b>This is a Demo verison of the app with pre-computed responses. For the chatbot functionality please get in touch with us at <a href=\"mailto:info@algoanalytics.com\" style=\"color: #789be6;\">info@algoanalytics.com</a></b> </li>\n"
+"                                </ol>\n"
+"                            "
+msgstr ""
+"<h11>アプリの使用方法に関するいくつかの指示を次に示します！</h11>\n"
+"                                <ol>\n"
+"                                    <li> SAMPE質問セクションに表示されているオプションから「質問を使用する」をクリックして、サンプルの質問を選択してください！</li>\n"
+"                                    <li>サンプルの質問を選択した後、チャット入力が入力されます！</li>\n"
+"                                    <li>「回答を取得」をクリックして、LLMSを使用して回答を生成します！</li>\n"
+"                                    <li> <b>これは、事前に計算された応答を備えたアプリのデモの裏付けです。チャットボットの機能については、<a href=\"mailto:info@algoanalytics.com\" style = \"color:＃7896;\"> info@algoanalytics.com </a> </b> </liでお問い合わせください>\n"
+"                                </ol>"
+
+#: dashboard.py:200
+msgid "Chat with our LLM-Powered Healthcare Agent"
+msgstr "LLM駆動のヘルスケアエージェントとチャットします"
+
+#: dashboard.py:200
+msgid "Please use only sample questions!"
+msgstr "サンプルの質問のみを使用してください！"
+
+#: dashboard.py:203
+msgid "Get Answer"
+msgstr "答えを取得します"
+
+#: dashboard.py:203
+msgid "Click only if sample question is selected!"
+msgstr "サンプルの質問が選択されている場合にのみクリックしてください！"
+
+#: dashboard.py:218 dashboard.py:261
+msgid "Generating your answer ✨"
+msgstr "あなたの答えを生成します✨"
+
+#: dashboard.py:226 dashboard.py:271
+msgid "Not able to find anything. Please ask another question."
+msgstr "何も見つけることができません。別の質問をしてください。"
+
+#: homepage_content.py:18
+msgid "AlgoMed"
+msgstr "アルゴム"
+
+#: homepage_content.py:19 homepage_content.py:105
+msgid "A Healthcare Chat Assistant for all your medical questions!"
+msgstr "すべての医学的な質問のためのヘルスケアチャットアシスタント！"
+
+#: homepage_content.py:20 homepage_content.py:106
+msgid "Powered by Large Language Models (LLM)"
+msgstr "大規模な言語モデル（LLM）を搭載"
+
+#: homepage_content.py:56
+msgid "Medical Document Understanding"
+msgstr "医療文書の理解"
+
+#: homepage_content.py:57
+msgid ""
+"Our advanced healthcare chatbot can effortlessly analyze various medical "
+"documents, including research papers and clinical notes. Simplify your "
+"medical data interpretation as our chatbot handles complexity, allowing you "
+"to focus on delivering quality healthcare."
+msgstr ""
+"当社の高度なヘルスケアチャットボットは、研究論文や臨床ノートなど、さまざまな医療文書を簡単に分析できます。チャットボットが複雑さを処理し、質の高いヘルスケアの提供に集中できるように、医療データの解釈を簡素化します。"
+
+#: homepage_content.py:62 homepage_content.py:111
+msgid "Precise and Summarized Responses"
+msgstr "正確で要約された応答"
+
+#: homepage_content.py:63
+msgid ""
+"Say goodbye to lengthy medical jargon. Our chatbot provides precise and "
+"concise answers, summarizing complex medical information into easy-to-"
+"understand responses. Enhance patient communication and trust in your "
+"healthcare services."
+msgstr ""
+"長い医療用語に別れを告げてください。チャットボットは、正確で簡潔な回答を提供し、複雑な医療情報を理解しやすい回答にまとめます。患者のコミュニケーションを強化し、ヘルスケアサービスに信頼します。"
+
+#: homepage_content.py:68 homepage_content.py:115
+msgid "Contextually Aware"
+msgstr "文脈的に認識"
+
+#: homepage_content.py:69
+msgid ""
+"Our chatbot understands the context of medical queries and adapts its "
+"responses accordingly. It engages in interactive conversations, guiding "
+"users to provide relevant medical details for accurate responses. Every "
+"interaction is designed to be productive and meaningful."
+msgstr ""
+"チャットボットは医療質問のコンテキストを理解し、それに応じてその回答を適応させます。インタラクティブな会話に従事し、ユーザーが正確な対応のために関連する医療の詳細を提供するようガイドします。すべての相互作用は、生産的で意味のあるものになるように設計されています。"
+
+#: homepage_content.py:80
+msgid "For more information please contact us at"
+msgstr "詳細については、までお問い合わせください"
+
+#: homepage_content.py:104
+msgid "AlgoAnalytics brings you AlgoMed!"
+msgstr "アルゴナリチクスはあなたに藻類をもたらします！"
+
+#: homepage_content.py:108
+msgid "Clinical Data Analysis"
+msgstr "臨床データ分析"
+
+#: homepage_content.py:109
+msgid ""
+"Our advanced healthcare chatbot can effortlessly analyze various clinical "
+"data, including research papers and clinical notes. Simplify your data "
+"interpretation as our chatbot handles complexity, allowing you to focus on "
+"delivering quality healthcare."
+msgstr ""
+"高度なヘルスケアチャットボットは、研究論文や臨床ノートなど、さまざまな臨床データを楽に分析できます。チャットボットが複雑さを処理し、質の高いヘルスケアの提供に集中できるように、データの解釈を簡素化します。"
+
+#: homepage_content.py:112
+msgid ""
+"Say goodbye to lengthy medical jargon. Our chatbot provides precise and "
+"concise answers, summarizing complex medical information into easy-to-"
+"understand responses."
+msgstr "長い医療用語に別れを告げてください。チャットボットは、正確で簡潔な回答を提供し、複雑な医療情報を理解しやすい回答にまとめます。"
+
+#: homepage_content.py:116
+msgid ""
+"Our chatbot understands the context of medical queries and adapts its "
+"responses accordingly. It engages in interactive conversations, guiding "
+"users to provide relevant medical details for accurate responses."
+msgstr ""
+"チャットボットは医療質問のコンテキストを理解し、それに応じてその回答を適応させます。インタラクティブな会話に従事し、ユーザーが正確な対応のために関連する医療の詳細を提供するようガイドします。"
+
+#: homepage_content.py:519
+msgid "Try Demo"
+msgstr "デモを試してみてください"
+
+#: homepage_content.py:529
+msgid "Address"
+msgstr "住所"
+
+#: homepage_content.py:530
+msgid ""
+"Alacrity India Innovation Centre, Ideas to Impacts Building.\n"
+"                \n"
+"Pallod Farm Lane 3, \n"
+"\n"
+" Near Vijay Sales, \n"
+"\n"
+" Baner Road, Pune - 411045"
+msgstr ""
+"Alacrity India Innovation Center、Ideas to Imfactime Building。\n"
+"                \n"
+"パロドファームレーン3、\n"
+"\n"
+" 近くのヴィジェイセールス、\n"
+"\n"
+" バナーロード、プネー-411045"
+
+#: homepage_content.py:536
+msgid "Email"
+msgstr "Eメール"
+
+#: homepage_content.py:537
+msgid "info@algoanalytics.com"
+msgstr "info@algoanalytics.com"
+
+#: homepage_content.py:563
+msgid "Social Presence"
+msgstr "社会的存在"
