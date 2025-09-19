@@ -57,6 +57,33 @@ def demo_dashboard(_gettext):
     ]
 
     with st.container():
+        # --- Demo Info Box ---
+        st.markdown("""
+        <style>
+        .demo-info-box {
+            background: linear-gradient(90deg, #e3f0ff 60%, #f4f8ff 100%);
+            border-radius: 18px;
+            box-shadow: 0 4px 16px rgba(100,149,237,0.10);
+            padding: 10px 28px;
+            margin: 1px auto 30px auto;
+            font-size: 20px;
+            color: #222;
+            font-family: 'Poppins', sans-serif;
+            border-left: 7px solid #4169E1;
+            max-width: 1000px;
+            text-align: center;
+            font-weight: 400;
+        }
+        </style>
+        """, unsafe_allow_html=True)
+        st.markdown(
+            "<div class='demo-info-box'>"
+            "This is a <b>demo version</b> of the app.<br>"
+            "Please <b>contact us</b> — we would love to connect over a meeting!"
+            "</div>",
+            unsafe_allow_html=True
+        )
+
         # Layout: result on left, selection + preview on right
         selection_column, result_column = st.columns((1, 1))
 

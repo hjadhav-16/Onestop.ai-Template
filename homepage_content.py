@@ -4,8 +4,8 @@ from utils.load import load_base64_image
 import streamlit.components.v1 as components
 
 #from utils.load import load_lottiefile
-from utils.design_utils import create_featurecard, create_specific_feature
-from utils.load import load_base64_image
+
+
 
 def homepage_content(_gettext):
 
@@ -72,13 +72,11 @@ def homepage_content(_gettext):
                         </div>
                         """, unsafe_allow_html=True)
 
-def image_to_base64(image_path):
-    with open(image_path, "rb") as img_file:
-        return base64.b64encode(img_file.read()).decode()
+
     
 def homepage_vf(_gettext):
     import streamlit as st
-    import base64
+    
 
     # --- Title Section ---
     st.markdown("""
@@ -119,76 +117,32 @@ def homepage_vf(_gettext):
     st.markdown(f"<div class='poweredby'>Powered by Large Language Models (LLM)</div>", unsafe_allow_html=True)
     st.write("---")
 
-    # --- Try Demo Button (centered on screen) ---
-    st.markdown("""
-    <style>
-    .center-btn-outer {
-        width: 100vw;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        margin-bottom: 30px;
-        margin-top: 10px;
-    }
-    div.stButton > button {
-        width: 220px;
-        height: 50px;
-        font-size: 22px;
-        border-radius: 25px;
-        background-color: #0a4e8d;
-        color: white;
-        border: none;
-        margin-top: 10px;
-    }
-    div.stButton > button:hover {
-        background-color: #00008b;
-    }
-    </style>
-    """, unsafe_allow_html=True)
 
-    # Center with columns
-    col1, col2, col3 = st.columns([2,1.7,1])
-    with col2:
-        if st.button(_gettext("Try Demo"), key="demo_button"):
-            st.session_state.selected_tab = "Demo"
-            st.experimental_rerun()
 
 
     # --- Flowchart Section ---
     icon_paths = [
         "ui_assets/images/icon1.png",
-        "ui_assets/images/icon2.png",
-        "ui_assets/images/icon3.jpeg",
-        "ui_assets/images/icon4.png",
-        "ui_assets/images/icon5.png"
+        "ui_assets/images/icon2.jpeg",
+        "ui_assets/images/icon3.png",
     ]
-    def image_to_base64(image_path):
-        with open(image_path, "rb") as img_file:
-            return base64.b64encode(img_file.read()).decode()
-    icon_base64 = [image_to_base64(path) for path in icon_paths]
+    
+    icon_base64 = [load_base64_image(path) for path in icon_paths]
 
     # Highlighted text for each box
     steps = [
         {
             "icon": icon_base64[0],
-            "text": " <b>Upload a clear photo</b> of yourself using the upload option on the right."
+            "text": "<b>Discover</b> how accessories and fashion items look on you with our virtual try-on app."
         },
         {
             "icon": icon_base64[1],
-            "text": "Browse and <b>select the accessories</b> you’d like to try on (e.g., glasses, hats, jewelry)."
+            "text": "<b>Upload your photo</b>, pick products, and click <b>'Try On'</b> to preview instantly."
         },
         {
             "icon": icon_base64[2],
-            "text": "<b>Click</b> on the <b>'Try On'</b> button to generate a realistic preview."
+            "text": "<b>Get realistic previews</b> you can <b>save</b> or <b>share</b> anytime."
         },
-        {
-            "icon": icon_base64[3],
-            "text": "<b>Experiment</b> with <b>different combinations</b> by adding or removing accessories as you like."
-        },
-        {
-            "icon": icon_base64[4],
-            "text": "<b>Save</b> or <b>share</b> your favorite looks directly from the app."
-        }
     ]
 
     st.markdown("""
@@ -200,15 +154,15 @@ def homepage_vf(_gettext):
         align-items: center;
         gap: 0px;
         margin-bottom: 40px;
-        margin-top: 30px;
+        margin-top: 10px;
     }
     .flow-step {
         background: linear-gradient(135deg, #e3f0ff 60%, #f4f8ff 100%);
         border-radius: 18px;
         box-shadow: 0 4px 16px rgba(100,149,237,0.10);
         padding: 22px 18px 22px 18px;
-        min-width: 220px;
-        max-width: 260px;
+        width: 260px;
+        height: 280px;
         font-size: 17px;
         color: #222;
         font-family: 'Poppins', sans-serif;
@@ -267,6 +221,41 @@ def homepage_vf(_gettext):
     flow_html += '</div>'
 
     st.markdown(flow_html, unsafe_allow_html=True)
+
+    # --- Try Demo Button (centered on screen) ---
+    st.markdown("""
+    <style>
+    .center-btn-outer {
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 30px;
+        margin-top: 10px;
+    }
+    div.stButton > button {
+        width: 220px;
+        height: 50px;
+        font-size: 22px;
+        border-radius: 25px;
+        background-color: #0a4e8d;
+        color: white;
+        border: none;
+        margin-top: 10px;
+    }
+    div.stButton > button:hover {
+        background-color: #00008b;
+    }
+    </style>
+    """, unsafe_allow_html=True)
+
+    # Center with columns
+    col1, col2, col3 = st.columns([2,1.7,1])
+    with col2:
+        if st.button(_gettext("Try Demo"), key="demo_button"):
+            st.session_state.selected_tab = "Demo"
+            st.experimental_rerun()
+            
 def contact_us(_gettext):
     col1, col2, col3 = st.columns(3)
 

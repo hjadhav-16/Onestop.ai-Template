@@ -396,28 +396,8 @@ elif st.session_state.selected_tab in [_gettext("Demo"), _gettext("デモ")]:
 
     # Text content variables
     app_title_name = "Virtual Try-On"
-    app_title_tagline = "A Virtual Try-On Assistant for all your fashion and styling needs!"
-    readme_text = """
-    Welcome to the Virtual Try-On App
-    <br/>
-    <br/>
-    Discover how accessories look on you instantly with the power of AI. Upload your photo, select your favorite accessories, and preview your style in seconds.
-    <br/>
-    <br/>
-    Here's how to get started:
-    <br/>
-    <br/>
-    1. Select a style/look from the dropdown.
-    <br/>
-    2. Preview will be shown instantly.
-    <br/>
-    3. Click "Generate Try-On" to view the pre-generated result.
-    <br/>
-    4. This is a demo version. No real image generation is performed.
-    <br/>
-    <br/>
-    Enjoy a personalized and fun styling experience without stepping into a store!
-    """
+    app_title_tagline = "<b>A Virtual Try-On Assistant for all your fashion and styling needs!</b>"
+
 
     # App Title
     app_title_styles = """
@@ -487,38 +467,6 @@ elif st.session_state.selected_tab in [_gettext("Demo"), _gettext("デモ")]:
                 font-size: 1.125rem;
             }
         }
-        .readme-dialog {
-            z-index: -10;
-            width: 70%;
-            max-height: 60vh;
-            margin-top: 20vh;
-            overflow-y: auto;
-            padding: 1rem;
-            border: 2px solid #789BE6;
-            transform: translate(0,-100%);
-            transition: transform 1s;
-            display: block;
-            # flex-direction: column;
-            # align-items: center;
-            # justify-content: center;
-        }
-        .readme-dialog[open] {
-            z-index: 10;
-            transform: translate(0,0);
-            pointer-events: inherit;
-        }
-        .readme-dialog::backdrop {
-            background-color: rgba(0, 0, 0, 0.5);
-        }
-        .readme-dialog-text {
-            padding: 1rem 2rem;
-        }
-        .readme-dialog-text * {
-            font-family: 'Poppins', sans-serif;
-            font-size: 1.1rem !important;
-            font-weight: 400;
-            line-height: 1.5rem;
-        }
     </style>
     """
     app_title_html = f"""
@@ -533,46 +481,13 @@ elif st.session_state.selected_tab in [_gettext("Demo"), _gettext("デモ")]:
             <div class="app-title-text">{app_title_name}</div>
             <div class="app-title-subtext">{app_title_tagline}</div>
         </div>
-        <button id="open-readme-dialog" class="app-title-button app-title-button-readme">
-                <div>Readme</div>
-                <img alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjYgMjYiPjxwYXRoIGZpbGw9ImN1cnJlbnRDb2xvciIgZD0iTTQgMEMxLjc5NSAwIDAgMS43OTUgMCA0djE4YzAgMi4yMDUgMS43OTUgNCA0IDRoMTNjMS4wNjMgMCAyLjUzOS0xLjUzNSA0LjI1LTMuMjgxYy4yNC0uMjQ0LjQ3LS40NzMuNzE5LS43MTljLjI0Ni0uMjQ4LjUwNi0uNTEuNzUtLjc1QzI0LjQ2NiAxOS41MzggMjYgMTguMDYzIDI2IDE3VjRjMC0yLjIwNS0xLjc5NS00LTQtNHptMCAyaDE4YTIgMiAwIDAgMSAyIDJ2MTNjMCAuOTk1LTEuMDAyIDEtMiAxaC0zYy0uNTUxIDAtMSAuNDQ5LTEgMXYzLjA2M2MwIC44ODcuMDAyIDEuNzUzLS43MTkgMS45MzdINGEyIDIgMCAwIDEtMi0yVjRhMiAyIDAgMCAxIDItMm0yLjgxMyA2QTEuMDAxIDEuMDAxIDAgMCAwIDcgMTBoMTJhMSAxIDAgMSAwIDAtMkg3YTEgMSAwIDAgMC0uMDk0IDBhMS4wMDEgMS4wMDEgMCAwIDAtLjA5MyAwbTAgNUExLjAwMSAxLjAwMSAwIDAgMCA3IDE1aDEwYTEgMSAwIDEgMCAwLTJIN2ExIDEgMCAwIDAtLjA5NCAwYTEuMDAxIDEuMDAxIDAgMCAwLS4wOTMgMCIvPjwvc3ZnPg==" />
-        </button>
     </div>
-    """
-
-    app_title_readme_html = f"""
-    <dialog id="readme-dialog" class="readme-dialog">
-    <div class="readme-dialog-text">
-    {readme_text}
-    </div>
-    </dialog>
-    """
-
-    app_title_readme_js = """
-        <script>
-        const dialog = window.parent.document.getElementById('readme-dialog');
-        
-        dialog.addEventListener('click', function(event) {
-            const rect = dialog.getBoundingClientRect();
-            const isInDialog = (rect.top <= event.clientY && event.clientY <= rect.top + rect.height &&
-            rect.left <= event.clientX && event.clientX <= rect.left + rect.width);
-            if (!isInDialog) {
-            dialog.close();
-            }
-        });
-
-        const readmeButton = window.parent.document.getElementById('open-readme-dialog');
-        readmeButton?.addEventListener('click', (event) => {
-            dialog.showModal();
-        });
-        </script>
     """
 
     st.markdown(
-        app_title_styles + app_title_html + app_title_readme_html,
+        app_title_styles + app_title_html,
         unsafe_allow_html=True,
     )
-    components.html(app_title_readme_js, height=0, width=0)
     
     demo_dashboard(_gettext)
     st.write()
