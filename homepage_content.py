@@ -1,5 +1,4 @@
 import streamlit as st
-import base64
 from utils.load import load_base64_image
 import streamlit.components.v1 as components
 
@@ -15,6 +14,8 @@ def homepage_content(_gettext):
         base64_image= load_base64_image("ui_assets/images/hc_background.jpg")    
         background_image = f"data:image/jpeg;base64,{base64_image}"
         
+        # Make necessary changes
+
         title = _gettext("Virtual Try-On")
         sub = _gettext("A Virtual Try-On Assistant for all your fashion and styling needs!")
         subhead = _gettext("Powered by Large Language Models (LLM)")
@@ -129,19 +130,19 @@ def homepage_vf(_gettext):
     
     icon_base64 = [load_base64_image(path) for path in icon_paths]
 
-    # Highlighted text for each box
+    # Text for each flow chart container 
     steps = [
         {
             "icon": icon_base64[0],
-            "text": "<b>Discover</b> how accessories and fashion items look on you with our virtual try-on app."
+            "text": "This is demo text put your own text here ."
         },
         {
             "icon": icon_base64[1],
-            "text": "<b>Upload your photo</b>, pick products, and click <b>'Try On'</b> to preview instantly."
+            "text": "Put all the images above in the icon_path."
         },
         {
             "icon": icon_base64[2],
-            "text": "<b>Get realistic previews</b> you can <b>save</b> or <b>share</b> anytime."
+            "text": "Add more of these for more containers."
         },
     ]
 

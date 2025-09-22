@@ -10,10 +10,8 @@ def demo_dashboard(_gettext):
     if 'past' not in st.session_state:
         st.session_state['past'] = []
 
-    # Load config (kept for style compatibility)
-    config_data = load_config("config.toml")
 
-    # Define your image sets (replace filenames with your own images in ui_assets/images/)
+    # Put your appilacation logic below here.
     image_sets = [
         {
             "name": _gettext("Set 1"),

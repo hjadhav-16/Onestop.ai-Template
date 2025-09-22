@@ -35,7 +35,7 @@ except Exception as e:
     print("inside exception")
     print(e)
 # =============================================================================================================
-
+#Make neccesary changes 
 st.set_page_config(
     page_title="Virtual Try-On", layout="wide", page_icon="ui_assets/images/algo-logo.png"
 )
@@ -183,7 +183,7 @@ def navbar():
 
 navbar()
 
-## FAQ Section
+## FAQ Section (Replace with your own question for the app)
 def FAQSection():
     faq_list = [
         {
@@ -395,6 +395,7 @@ elif st.session_state.selected_tab in [_gettext("Demo"), _gettext("デモ")]:
     )
 
     # Text content variables
+    # Make neccesary changes
     app_title_name = "Virtual Try-On"
     app_title_tagline = "<b>A Virtual Try-On Assistant for all your fashion and styling needs!</b>"
 

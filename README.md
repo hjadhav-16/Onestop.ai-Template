@@ -1,1 +1,1 @@
-Virtual Try-on Application
+Onestop.ai Appplication Template
